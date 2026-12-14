@@ -3,6 +3,43 @@
 Newest first. A decision made in a Claude Design chat or a meeting is recorded here, because those
 are not kept.
 
+## 2026-12-14 — icon vocabulary, v0.6.0
+
+The elementals map (the console's map of what a person and an agent can do on Recordbench and
+Lace) needs icons for its research steps, its surfaces, its states, its makers and its reach, and
+an icon for each elemental and app. Each product drew its own until now. The family now ships one
+vocabulary: `icons.json` and `icons.svg`, built from `icons/vocabulary.json`. The contact sheet is
+`design/cards/icon-vocabulary.html`.
+
+- **One style.** Stroked line icons on a 24-unit grid, stroke 2, round caps and joins, drawn in
+  `currentColor` with no fill. The drawings are vendored from Lucide (ISC, with the MIT notice
+  for its Feather-derived icons) by `scripts/vendor-icons.mjs`; the licence ships as
+  `icons-LICENSE.txt`. An icon of our own is drawn on the same grid, in the same weight.
+- **One icon per meaning, and one meaning per icon.** No two names share a drawing, and no icon
+  appears in two places. The build refuses a vocabulary that breaks either rule.
+- **The semantic maps are fixed by the package.** `steps` (the ten research steps), `surfaces`
+  (the seven ways in), `status` (the five derived statuses, keyed by the id the map computes:
+  `exists`, `half-built`, `specified`, `wanted`, `retiring`), `makers` (`recordbench`, `lace`,
+  `other`) and `reach` (`both`, `person-only`, `agent-only`, `program-only`, `nobody`). A product
+  does not choose these.
+- **An elemental or app picks an act.** Its registry entry names one icon from the package's
+  `acts` list in an `icon` field, in kebab-case. The acts are named for what the elemental does,
+  in plain words: `search`, `capture`, `quote`, `verdict`, `export`, `session` and so on. The list
+  was drawn from the two registries so that every elemental and app has an apt act; most acts
+  cover one to six of them.
+- **An unknown name falls back to the step icon.** An entry with no `icon`, or one that names an
+  icon not in `acts`, shows the icon of its step. The map flags the unknown name; it never fails
+  to draw.
+- **An icon never carries meaning alone.** It always stands beside its words, or carries an
+  accessible label (`aria-label`, or `<title>` in the sprite) with the full words. Each icon's
+  `title` in the data is that one-line meaning, so a legend can teach it.
+- **No colour inside an icon.** An icon takes the colour of its text. State colour, where a view
+  uses it, goes on the element around the icon, never in it.
+- **Adding an act** is a change to this package: a name, a one-line meaning and a drawing, then a
+  minor release. A product never ships an act icon of its own.
+- `family-actions.css` draws a 24-unit icon at stroke 2 inside `.rt-ctx-action`, so a contextual
+  action can use the family set beside the older 16-unit drawings.
+
 ## 2026-12-14 — how the family sends mail
 
 Thomas, the same day, on the plan for transactional mail: *ok great then lets do it*. Written up

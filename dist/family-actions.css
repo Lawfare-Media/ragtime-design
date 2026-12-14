@@ -1,4 +1,4 @@
-/* @lawfare/ragtime-design v0.5.0 · generated from tokens/family.json · do not edit */
+/* @lawfare/ragtime-design v0.6.0 · generated from tokens/family.json · do not edit */
 /*
  * Contextual actions. Import after family.css.
  *
@@ -66,6 +66,9 @@
   stroke-width: var(--rt-icon-stroke);
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+.rt-ctx-action svg[viewBox="0 0 24 24"] {
+  stroke-width: 2; /* the family icon set (icons.svg, icons.json) is drawn at 2 on a 24-unit grid */
 }
 .rt-ctx-action:hover {
   color: var(--rt-accent);
