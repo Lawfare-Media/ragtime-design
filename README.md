@@ -22,6 +22,7 @@ dist/                generated and committed: family.css, family-fonts.css, fami
                      family-actions.css, family.json, fonts/
 design/              mirror of the Claude Design project "RAGtime Family": index.html, cards/
 design/fixtures.json the only investigation names a mockup may show (the repo is public)
+docs/email.md        the rules for mail every family system sends; email/ holds RAGtime's auth templates
 docs/decisions.md    what was decided, when and why. Design chats are not a record
 consumers.json       each consumer and the package.json that depends on this
 ```
