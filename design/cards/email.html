@@ -29,7 +29,7 @@
 <style>.back{display:inline-block;font-size:12px;margin-bottom:14px}</style>
 <a class="back" href="../index.html">← Index</a>
 <h1>Email <span class="tag" style="border-color:#1f6b45;color:#1f6b45">ratified 2026-12-14</span></h1>
-<p class="lede">Every mail a family system sends shares one anatomy: a light sheet on paper, the system's wordmark and label, sections on soft rules, one teal action, and a footer that says who sent it and why. Each system keeps its voice in the wordmark, the label and the headline face. The rules are <code>docs/email.md</code>; the values are the <code>email</code> tokens. The samples below are the real renderers' output (watch) and the real templates (RAGtime).</p>
+<p class="lede">Every mail a family system sends shares one anatomy: a light sheet on paper, the system's wordmark and label, sections on soft rules, one teal action, and a footer that says who sent it and why. Each system keeps its voice in the wordmark, the label and the headline face. The rules are <code>docs/email.md</code>; the values are the <code>email</code> tokens. Every sample below is rendered by the sender's own code. How mail is sent (one provider, a key and subdomain per system, tags, delivery back to the watcher) is <code>docs/email.md</code>, <i>Sending</i>.</p>
 
 <h2>RAGtime watch</h2>
 <div class="mails">
@@ -61,9 +61,9 @@
 <h2>RAGtime</h2>
 <div class="mails">
   <div class="mail"><h3>Sign-in link</h3><iframe src="../email/ragtime-magic-link.html" height="620" title="RAGtime sign-in link"></iframe>
-    <p>Replaces the accounts project's default template. Source: <code>email/ragtime/magic-link.html</code>.</p></div>
+    <p>Written by the Worker through the accounts project's Send Email hook, and rendered here from it. Source: <code>ragtime-worker</code> <code>worker/auth-mail.js</code>.</p></div>
   <div class="mail"><h3>Sign-up confirmation</h3><iframe src="../email/ragtime-confirm-signup.html" height="620" title="RAGtime sign-up confirmation"></iframe>
-    <p>Source: <code>email/ragtime/confirm-signup.html</code>.</p></div>
+    <p>Source: <code>ragtime-worker</code> <code>worker/auth-mail.js</code>.</p></div>
 </div>
 
 <h2>Agents of Interest (the blog) <span class="tag" style="border-color:#676b70;color:#4a4f55">as shipped</span></h2>

@@ -10,7 +10,7 @@ Ruled 2026-12-14 (see `decisions.md`).
 
 | System | Sends | From | Built in |
 |---|---|---|---|
-| **RAGtime** | the sign-in link (and the sign-up confirmation) | `RAGtime <ragtime@ragtime.lawfaremedia.org>` | the accounts project's auth templates; source in `email/ragtime/` here |
+| **RAGtime** | the sign-in link, the sign-up confirmation, an invitation, an account recovery | `RAGtime <ragtime@ragtime.lawfaremedia.org>` | `ragtime-worker`, `worker/auth-mail.js`, called by the accounts project's Send Email hook (its decision 0002) |
 | **RAGtime watch** | the daily digest; one mail per piece of feedback a person files | `RAGtime watch <watch@watch.lawfaremedia.org>` | `ragtime-watch`, `reasoner/watch/mailhtml.py` |
 | **Agents of Interest** (the blog) | an editor's mailing: a note and the posts it points to | `Agents of Interest <agents-of-interest@ragtime.lawfaremedia.org>` | `lawfare-web`, `src/lib/mailing.ts` |
 | **Recordbench**, **Investigations**, the console | nothing today | | a first mail follows this page |
@@ -103,8 +103,57 @@ The watcher is an instrument, so its mail reads like one:
 - **A feedback mail leads with the person's words**, in Garamond, then the facts in a labelled
   list, then one button.
 
+## Sending
+
+How every family system sends, so that a mail arrives and a mail that does not is noticed.
+Ruled 2026-12-14.
+
+- **One provider, through its API.** Resend, by HTTPS, from the system's own code. Never a
+  provider's SMTP send with a template held in a dashboard: that has no review, no history and
+  no test. RAGtime's sign-in mail left SMTP for this reason (ragtime-worker decision 0002).
+- **Templates in git, rendered by the system's own code**, in its own language, against these
+  rules. There is no shared mail service: at this volume it would be one more thing to run and
+  page on.
+- **A sending subdomain per product, never the bare `lawfaremedia.org`:**
+  `ragtime.lawfaremedia.org` (RAGtime's sign-in mail, the blog) and `watch.lawfaremedia.org` (the
+  watcher). Each carries Resend's SPF (`send.`) and DKIM (`resend._domainkey.`) records.
+- **A key per system**, sending access only, limited to its domain. One leak exposes one sender,
+  and one key can be revoked alone.
+- **Tags on every send:** `system` (`ragtime`), `stream` (`auth`, `watch`, `blog`) and, where it
+  helps, `action`. Resend sends them back on its delivery webhooks, and the watcher files a
+  bounce or complaint under its stream (ragtime-watch decision 0030). A tag value is letters,
+  digits, `_` and `-` only, and never an address.
+- **An idempotency key on every send**, from the thing that caused it (the hook's webhook id, a
+  mailing and its recipient), so a retry is never a second mail.
+- **Delivery comes back to the watcher.** Bounces, complaints, failures and delays reach
+  `POST /v1/mail-events`. A bounce opens a ticket on its stream; a burst pages (5 bounces or
+  failures in an hour; 3 failed sign-in sends in 15 minutes).
+- **Leave Resend's suppression list alone.** An address that bounced hard or complained is
+  suppressed, and a send to it does not go. Take one off only when its owner asks.
+
+**DMARC.** Checked 2026-12-14: neither subdomain has its own `_dmarc` record, so both take the
+organisation's policy (`lawfaremedia.org`: `p=quarantine`). Mail passes, because Resend's DKIM
+signature aligns with the organisation domain, but no report is sent anywhere, so a failing or
+spoofed sender goes unseen. Add one record per subdomain, with a reporting address the team
+reads:
+
+```
+_dmarc.ragtime.lawfaremedia.org  TXT  "v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:<reports address>"
+_dmarc.watch.lawfaremedia.org    TXT  "v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:<reports address>"
+```
+
+## Each repository checks the rules
+
+A mail client breaks these rules silently, so each sender has a check in its own CI:
+
+| Sender | Check |
+|---|---|
+| RAGtime sign-in mail | `ragtime-worker` `worker/auth-mail.test.js`: every kind of mail is light only, has its text part, and has no remote content; signature, idempotency and escaping |
+| RAGtime watch | `ragtime-watch` `reasoner/tests/test_mail.py`: the HTML part beside the unchanged text, light only, no remote content, escaped, tagged `watch` |
+| Agents of Interest | `lawfare-web` `scripts/check-mail-rules.mjs`: light only, HTML and text, no remote content, tagged `blog` |
+
 ## RAGtime's sign-in mail
 
-`email/ragtime/magic-link.html` and `email/ragtime/confirm-signup.html` are the accounts
-project's auth templates, in Supabase's template language (`{{ .ConfirmationURL }}`). The
-subjects are in `email/ragtime/README.md`, with the call that applies them.
+The words of the sign-in link, the sign-up confirmation, an invitation and an account recovery
+are in `ragtime-worker`, `worker/auth-mail.js`. The card's samples are rendered from it. A change
+to them is a pull request there.
