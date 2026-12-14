@@ -3,6 +3,30 @@
 Newest first. A decision made in a Claude Design chat or a meeting is recorded here, because those
 are not kept.
 
+## 2026-12-14 — email (proposed, not yet ruled), v0.4.0
+
+Thomas, the same day: the watch mails are plain, unformatted Markdown; *uplevel them, and develop
+branding within the design system for the mail each system sends.* The rules are `docs/email.md`;
+the card is `design/cards/email.html`.
+
+**Proposed:**
+
+- **One anatomy for every mail.** A 600px raised sheet on paper with a 3px accent rule on top;
+  the system's wordmark and label; sections on soft rules; one teal primary action; a footer on
+  paper that says who sent it, why you got it, and how to stop. HTML beside a complete text part,
+  inline styles and tables only, drawn light, everything escaped.
+- **Voices.** RAGtime: the Garamond wordmark and headline. RAGtime watch: the same wordmark with a
+  mono `WATCH` label; counts before words. Recordbench, when it first mails: Didot and Iowan.
+- **A new token group, `email`** (no CSS output): the mail font stacks (Inter named, never loaded),
+  the 600px width, a darker faint ink (`#676b70`, because `ink-faint` is 3.9:1 on paper) and three
+  signal colours with soft grounds, for the watcher's mail only.
+- **RAGtime's auth mail** gets templates in the family look, `email/ragtime/`, applied by hand
+  with `scripts/auth-templates.mjs`.
+
+**Open:** the signals; whether the blog's mailing keeps its own look (newsprint, vermilion,
+Caslon) or moves onto the family colours; whether the darker faint ink is for mail only or for
+the whole family.
+
 ## 2026-12-14 — contextual actions (decided by Thomas), v0.3.0
 
 Thomas, the same day: *communicate that things have contextual actions, without being verbose on

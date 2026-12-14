@@ -1,0 +1,92 @@
+<!-- @dsCard group="Patterns" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email</title>
+<style>
+  :root{--rt-accent:#006a72;--rt-ink:#1d2125;--rt-ink-soft:#4a4f55;--rt-ink-faint:#767a7f;--rt-rule:#d8d4cb;--rt-rule-soft:#e9e5dc;--rt-paper:#f5f3ee;--rt-raised:#fbfaf7;--rt-sunk:#efece5;--rt-font-ui:Inter,ui-sans-serif,system-ui,sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px;background:var(--rt-raised);color:var(--rt-ink);font:14px/1.5 var(--rt-font-ui)}
+  h1{font-size:15px;margin:0 0 3px;font-weight:650}
+  .lede{color:var(--rt-ink-soft);font-size:12.5px;margin:0 0 20px;max-width:78ch}
+  h2{font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--rt-ink-faint);font-weight:650;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--rt-rule)}
+  h3{font-size:12px;font-weight:600;margin:0 0 6px;color:var(--rt-ink-soft)}
+  .tag{display:inline-block;font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:1px 6px;border:1px solid #2b5c8a;color:#2b5c8a;border-radius:3px;margin-left:6px;vertical-align:2px}
+  code{font:12px ui-monospace,Menlo,monospace}
+  a{color:var(--rt-accent)}
+  .mails{display:grid;grid-template-columns:repeat(auto-fill,minmax(640px,1fr));gap:24px}
+  .mail iframe{width:100%;max-width:660px;border:1px solid var(--rt-rule);background:var(--rt-paper);display:block}
+  .mail p{font-size:12.5px;color:var(--rt-ink-soft);margin:6px 0 0;max-width:72ch}
+  pre{margin:0;padding:12px 14px;background:var(--rt-sunk);font:11.5px/1.5 ui-monospace,Menlo,monospace;color:var(--rt-ink-soft);white-space:pre-wrap;max-height:420px;overflow:auto}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  table{border-collapse:collapse;font-size:12.5px;width:100%}
+  td,th{padding:6px 8px;border-bottom:1px solid var(--rt-rule-soft);text-align:left;vertical-align:top}
+  th{color:var(--rt-ink-soft);font-weight:600;border-bottom:1px solid var(--rt-rule)}
+  .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.08)}
+  ol li{margin:0 0 8px}
+</style></head>
+<body>
+<style>.back{display:inline-block;font-size:12px;margin-bottom:14px}</style>
+<a class="back" href="../index.html">← Index</a>
+<h1>Email <span class="tag">proposal 2026-12-14</span></h1>
+<p class="lede">Every mail a family system sends shares one anatomy: a light sheet on paper, the system's wordmark and label, sections on soft rules, one teal action, and a footer that says who sent it and why. Each system keeps its voice in the wordmark, the label and the headline face. The rules are <code>docs/email.md</code>; the values are the <code>email</code> tokens. The samples below are the real renderers' output (watch) and the real templates (RAGtime).</p>
+
+<h2>RAGtime watch</h2>
+<div class="mails">
+  <div class="mail"><h3>Daily digest</h3><iframe src="../email/watch-digest.html" height="1180" title="RAGtime watch daily digest"></iframe>
+    <p>Counts first; the failing job above the open items; five tickets of one kind folded into one line; local, relative times; plumbing last. Rendered by <code>ragtime-watch</code> <code>mailhtml.digest</code> from the 14 December digest.</p></div>
+  <div class="mail"><h3>Feedback a person filed</h3><iframe src="../email/watch-feedback.html" height="640" title="RAGtime watch feedback mail"></iframe>
+    <p>The person's words lead, in Garamond; then the facts; then one button to the console.</p></div>
+</div>
+
+<div class="mail" style="margin-top:20px"><h3>Before: the digest as it went out</h3><pre># ragtime watch — digest to Mon 14 Dec 07:00 EST
+
+## Open (7)
+- [digest] runner-match-presidential failed its Sun 13 Dec 08:00 EST run (exit 1) — since 2026-11-19T17:07
+- [ticket] mcp.problem_report (2561f7ed259bb8139ea4a0c4818dd8db) (acknowledged) — since 2026-11-25T00:28
+- [ticket] mcp.problem_report (75b9dc4ac863af361ad2c726aa319b3f) (acknowledged) — since 2026-11-25T13:47
+- [ticket] mcp.problem_report (fc0fc0d95a8bf28a9f50597faf14e362) (acknowledged) — since 2026-12-02T23:49
+- [ticket] mcp.problem_report (1bf5b66ea0d8f57ddbfa9702f206aefb) (acknowledged) — since 2026-12-08T21:12
+- [ticket] mcp.problem_report (1af679071a349c58263e286a453bb824) (acknowledged) — since 2026-12-12T18:06
+- [ticket] recordbench.feedback (01M9NQMNVWNZWTTJFP469PZJJC) (acknowledged) — since 2026-12-12T18:18
+
+## Resolved in the last 24h (0)
+
+## Scheduled jobs
+1 failed, 10 ok, 2 unarmed
+- runner-match-presidential: failed
+- never reported (not yet wired): preservation-daily, preservation-monthly
+…</pre><p>The same text still goes as the mail's text part, so a client that drops the HTML shows this.</p></div>
+
+<h2>RAGtime</h2>
+<div class="mails">
+  <div class="mail"><h3>Sign-in link</h3><iframe src="../email/ragtime-magic-link.html" height="620" title="RAGtime sign-in link"></iframe>
+    <p>Replaces the accounts project's default template. Source: <code>email/ragtime/magic-link.html</code>.</p></div>
+  <div class="mail"><h3>Sign-up confirmation</h3><iframe src="../email/ragtime-confirm-signup.html" height="620" title="RAGtime sign-up confirmation"></iframe>
+    <p>Source: <code>email/ragtime/confirm-signup.html</code>.</p></div>
+</div>
+
+<h2>Agents of Interest (the blog) <span class="tag" style="border-color:#767a7f;color:#4a4f55">as shipped</span></h2>
+<p class="lede">The blog's mailing already follows the rules: two parts, tables and inline styles, light only, escaped, a footer that says who, why and how to leave. It keeps its own look from the site: newsprint paper <span class="sw" style="background:#f3efe6"></span>, one vermilion <span class="sw" style="background:#b3361f"></span>, a Caslon masthead and Georgia for reading, and a band that says the readers are simulated. See it with the blog admin's mailing preview (<code>/api/mail/&lt;id&gt;/preview</code>). Whether it moves onto the family's colours is open question 2.</p>
+
+<h2>Tokens</h2>
+<table>
+<tr><th>Token</th><th>Value</th><th>Use</th></tr>
+<tr><td><code>email.font-ui</code></td><td><code>-apple-system, … Inter, Helvetica, Arial</code></td><td>Chrome and body. Inter is never loaded in mail.</td></tr>
+<tr><td><code>email.font-mono</code></td><td><code>ui-monospace, … Menlo, Consolas</code></td><td>Ids, times, job and event names.</td></tr>
+<tr><td><code>email.font-garamond</code></td><td><code>'EB Garamond', Garamond, … Georgia</code></td><td>The RAGtime wordmark and a mail's one headline.</td></tr>
+<tr><td><code>email.width</code></td><td>600px</td><td>The sheet.</td></tr>
+<tr><td><code>email.ink-faint</code></td><td><span class="sw" style="background:#676b70"></span>#676b70</td><td>The family's #767a7f is 3.9:1 on paper; this passes 4.5:1 on raised, paper and sunk.</td></tr>
+<tr><td><code>email.signal-fail</code></td><td><span class="sw" style="background:#a3321f"></span>#a3321f on <span class="sw" style="background:#f6e3de"></span>#f6e3de</td><td>Watch only: failed, missed, paged.</td></tr>
+<tr><td><code>email.signal-warn</code></td><td><span class="sw" style="background:#7f5600"></span>#7f5600 on <span class="sw" style="background:#f4ead2"></span>#f4ead2</td><td>Watch only: a ticket.</td></tr>
+<tr><td><code>email.signal-ok</code></td><td><span class="sw" style="background:#2c6a45"></span>#2c6a45 on <span class="sw" style="background:#e0ede4"></span>#e0ede4</td><td>Watch only: ran and reported.</td></tr>
+</table>
+<p class="lede" style="margin-top:8px">Every other colour is <code>color.light</code>: paper, raised, sunk, ink, ink-soft, rule, rule-soft, accent, accent-soft.</p>
+
+<h2>Open</h2>
+<ol>
+  <li><b>Signals.</b> Give the watcher's mail three state colours, outside the one-live-colour rule, for mail only?</li>
+  <li><b>Agents of Interest.</b> Keep the blog's own look in mail, or move its mailing onto the family colours and sans with its Caslon masthead kept?</li>
+  <li><b>Faint ink.</b> Darken <code>ink-faint</code> for mail only (#676b70), or for the whole family?</li>
+</ol>
+</body></html>
