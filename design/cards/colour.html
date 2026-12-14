@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Colour — today and proposed</title>
 <style>
-  :root{--ink:#1d2125;--soft:#4a4f55;--faint:#767a7f;--rule:#d8d4cb;--paper:#fbfaf7;--teal:#006a72}
+  :root{--ink:#1d2125;--soft:#4a4f55;--faint:#676b70;--rule:#d8d4cb;--paper:#fbfaf7;--teal:#006a72}
   *{box-sizing:border-box}
   body{margin:0;padding:28px;background:var(--paper);color:var(--ink);font:14px/1.5 Inter,ui-sans-serif,system-ui,sans-serif}
   h1{font-size:15px;margin:0 0 3px;font-weight:650}
@@ -49,7 +49,7 @@
   <div class="chip"><div class="s" style="background:#dcebea"></div><b>accent-soft</b><span>#dcebea</span><p>Selection, current row.</p></div>
   <div class="chip"><div class="s" style="background:#1d2125"></div><b>ink</b><span>#1d2125</span><p>Body and headings.</p></div>
   <div class="chip"><div class="s" style="background:#4a4f55"></div><b>ink-soft</b><span>#4a4f55</span><p>Secondary text, nav links.</p></div>
-  <div class="chip"><div class="s" style="background:#767a7f"></div><b>ink-faint</b><span>#767a7f</span><p>Meta, separators, placeholders.</p></div>
+  <div class="chip"><div class="s" style="background:#676b70"></div><b>ink-faint</b><span>#676b70</span><p>Meta, separators, placeholders. Was #767a7f until 2026-12-14: 3.9:1 on paper, now 4.5:1 or better.</p></div>
   <div class="chip"><div class="s" style="background:#d8d4cb"></div><b>rule</b><span>#d8d4cb</span><p>Hairlines. Warm, not blue-grey.</p></div>
   <div class="chip"><div class="s" style="background:#fbfaf7"></div><b>raised</b><span>#fbfaf7</span><p>Sheets, menus, cards. RAGtime's paper today.</p></div>
   <div class="chip"><div class="s" style="background:#f5f3ee"></div><b>paper</b><span>#f5f3ee</span><p>The page. Chrome paints this, never white.</p></div>
@@ -66,6 +66,20 @@
   <div class="chip"><div class="s" style="background:#20252a"></div><b>raised</b><span>#20252a</span></div>
   <div class="chip"><div class="s" style="background:#16191b;border-color:#33383c"></div><b>paper</b><span>#16191b</span></div>
   <div class="chip"><div class="s" style="background:#131416;border-color:#33383c"></div><b>press</b><span>#131416</span></div>
+</div></div>
+
+<h2>Signals — ruled 2026-12-14</h2>
+<p class="lede" style="margin:0 0 10px">State only: failed, needs a look, ran. Each has a soft ground for a chip. They do not replace the accent, which stays the one colour for links, focus and the current place. First used by the RAGtime watch mail; open to every product.</p>
+<div class="grid">
+  <div class="chip"><div class="s" style="background:#a3321f"></div><b>signal-fail</b><span>#a3321f</span><p>Failed, missed, paged. Soft #f6e3de.</p></div>
+  <div class="chip"><div class="s" style="background:#7f5600"></div><b>signal-warn</b><span>#7f5600</span><p>Needs a look, a ticket. Soft #f4ead2.</p></div>
+  <div class="chip"><div class="s" style="background:#2c6a45"></div><b>signal-ok</b><span>#2c6a45</span><p>Ran and reported. Soft #e0ede4.</p></div>
+</div>
+<div class="dark" style="margin-top:10px"><div class="grid">
+  <div class="chip"><div class="s" style="background:#e58a74"></div><b>signal-fail</b><span>#e58a74</span><p>Soft #3a221d.</p></div>
+  <div class="chip"><div class="s" style="background:#dcaa52"></div><b>signal-warn</b><span>#dcaa52</span><p>Soft #342a19.</p></div>
+  <div class="chip"><div class="s" style="background:#7fc59c"></div><b>signal-ok</b><span>#7fc59c</span><p>Soft #1b3125.</p></div>
+  <div class="chip"><div class="s" style="background:#918f89"></div><b>ink-faint</b><span>#918f89</span><p>Was #85837d, 4.1:1 on raised.</p></div>
 </div></div>
 
 <h2>Left alone on purpose</h2>

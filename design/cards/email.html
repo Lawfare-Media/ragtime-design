@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Email</title>
 <style>
-  :root{--rt-accent:#006a72;--rt-ink:#1d2125;--rt-ink-soft:#4a4f55;--rt-ink-faint:#767a7f;--rt-rule:#d8d4cb;--rt-rule-soft:#e9e5dc;--rt-paper:#f5f3ee;--rt-raised:#fbfaf7;--rt-sunk:#efece5;--rt-font-ui:Inter,ui-sans-serif,system-ui,sans-serif}
+  :root{--rt-accent:#006a72;--rt-ink:#1d2125;--rt-ink-soft:#4a4f55;--rt-ink-faint:#676b70;--rt-rule:#d8d4cb;--rt-rule-soft:#e9e5dc;--rt-paper:#f5f3ee;--rt-raised:#fbfaf7;--rt-sunk:#efece5;--rt-font-ui:Inter,ui-sans-serif,system-ui,sans-serif}
   *{box-sizing:border-box}
   body{margin:0;padding:28px;background:var(--rt-raised);color:var(--rt-ink);font:14px/1.5 var(--rt-font-ui)}
   h1{font-size:15px;margin:0 0 3px;font-weight:650}
@@ -28,7 +28,7 @@
 <body>
 <style>.back{display:inline-block;font-size:12px;margin-bottom:14px}</style>
 <a class="back" href="../index.html">← Index</a>
-<h1>Email <span class="tag">proposal 2026-12-14</span></h1>
+<h1>Email <span class="tag" style="border-color:#1f6b45;color:#1f6b45">ratified 2026-12-14</span></h1>
 <p class="lede">Every mail a family system sends shares one anatomy: a light sheet on paper, the system's wordmark and label, sections on soft rules, one teal action, and a footer that says who sent it and why. Each system keeps its voice in the wordmark, the label and the headline face. The rules are <code>docs/email.md</code>; the values are the <code>email</code> tokens. The samples below are the real renderers' output (watch) and the real templates (RAGtime).</p>
 
 <h2>RAGtime watch</h2>
@@ -66,8 +66,8 @@
     <p>Source: <code>email/ragtime/confirm-signup.html</code>.</p></div>
 </div>
 
-<h2>Agents of Interest (the blog) <span class="tag" style="border-color:#767a7f;color:#4a4f55">as shipped</span></h2>
-<p class="lede">The blog's mailing already follows the rules: two parts, tables and inline styles, light only, escaped, a footer that says who, why and how to leave. It keeps its own look from the site: newsprint paper <span class="sw" style="background:#f3efe6"></span>, one vermilion <span class="sw" style="background:#b3361f"></span>, a Caslon masthead and Georgia for reading, and a band that says the readers are simulated. See it with the blog admin's mailing preview (<code>/api/mail/&lt;id&gt;/preview</code>). Whether it moves onto the family's colours is open question 2.</p>
+<h2>Agents of Interest (the blog) <span class="tag" style="border-color:#676b70;color:#4a4f55">as shipped</span></h2>
+<p class="lede">The blog's mailing already follows the rules: two parts, tables and inline styles, light only, escaped, a footer that says who, why and how to leave. It keeps its own look from the site: newsprint paper <span class="sw" style="background:#f3efe6"></span>, one vermilion <span class="sw" style="background:#b3361f"></span>, a Caslon masthead and Georgia for reading, and a band that says the readers are simulated. See it with the blog admin's mailing preview (<code>/api/mail/&lt;id&gt;/preview</code>). It keeps that look by ruling (2026-12-14).</p>
 
 <h2>Tokens</h2>
 <table>
@@ -76,17 +76,16 @@
 <tr><td><code>email.font-mono</code></td><td><code>ui-monospace, … Menlo, Consolas</code></td><td>Ids, times, job and event names.</td></tr>
 <tr><td><code>email.font-garamond</code></td><td><code>'EB Garamond', Garamond, … Georgia</code></td><td>The RAGtime wordmark and a mail's one headline.</td></tr>
 <tr><td><code>email.width</code></td><td>600px</td><td>The sheet.</td></tr>
-<tr><td><code>email.ink-faint</code></td><td><span class="sw" style="background:#676b70"></span>#676b70</td><td>The family's #767a7f is 3.9:1 on paper; this passes 4.5:1 on raised, paper and sunk.</td></tr>
-<tr><td><code>email.signal-fail</code></td><td><span class="sw" style="background:#a3321f"></span>#a3321f on <span class="sw" style="background:#f6e3de"></span>#f6e3de</td><td>Watch only: failed, missed, paged.</td></tr>
-<tr><td><code>email.signal-warn</code></td><td><span class="sw" style="background:#7f5600"></span>#7f5600 on <span class="sw" style="background:#f4ead2"></span>#f4ead2</td><td>Watch only: a ticket.</td></tr>
-<tr><td><code>email.signal-ok</code></td><td><span class="sw" style="background:#2c6a45"></span>#2c6a45 on <span class="sw" style="background:#e0ede4"></span>#e0ede4</td><td>Watch only: ran and reported.</td></tr>
+<tr><td><code>color.signal-fail</code></td><td><span class="sw" style="background:#a3321f"></span>#a3321f on <span class="sw" style="background:#f6e3de"></span>#f6e3de</td><td>Failed, missed, paged.</td></tr>
+<tr><td><code>color.signal-warn</code></td><td><span class="sw" style="background:#7f5600"></span>#7f5600 on <span class="sw" style="background:#f4ead2"></span>#f4ead2</td><td>A ticket, a warning.</td></tr>
+<tr><td><code>color.signal-ok</code></td><td><span class="sw" style="background:#2c6a45"></span>#2c6a45 on <span class="sw" style="background:#e0ede4"></span>#e0ede4</td><td>Ran and reported.</td></tr>
 </table>
-<p class="lede" style="margin-top:8px">Every other colour is <code>color.light</code>: paper, raised, sunk, ink, ink-soft, rule, rule-soft, accent, accent-soft.</p>
+<p class="lede" style="margin-top:8px">Every colour is <code>color.light</code>: paper, raised, sunk, ink, ink-soft, ink-faint (#676b70 since this ruling), rule, rule-soft, accent, accent-soft and the three signals.</p>
 
-<h2>Open</h2>
+<h2>Ruled 2026-12-14</h2>
 <ol>
-  <li><b>Signals.</b> Give the watcher's mail three state colours, outside the one-live-colour rule, for mail only?</li>
-  <li><b>Agents of Interest.</b> Keep the blog's own look in mail, or move its mailing onto the family colours and sans with its Caslon masthead kept?</li>
-  <li><b>Faint ink.</b> Darken <code>ink-faint</code> for mail only (#676b70), or for the whole family?</li>
+  <li><b>Signals</b> are family colours, light and dark, for state in any product. The watcher's mail is their first use.</li>
+  <li><b>Agents of Interest</b> keeps its own look in mail, as on the site.</li>
+  <li><b>Faint ink</b> is #676b70 (light) and #918f89 (dark) across the family, not for mail alone.</li>
 </ol>
 </body></html>

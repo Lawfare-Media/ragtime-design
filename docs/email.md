@@ -4,7 +4,7 @@ Every system in the family that mails a person follows this page. It is the fami
 applied to mail: the anatomy and the foundations are shared, and each system keeps its own voice.
 The card is `design/cards/email.html`; the tokens are `email` in `tokens/family.json`.
 
-Proposed 2026-12-14, not yet ruled (see `decisions.md`).
+Ruled 2026-12-14 (see `decisions.md`).
 
 ## Who sends what
 
@@ -53,7 +53,7 @@ paper ────────────────────────�
 | Role | Value | Token |
 |---|---|---|
 | Ground | `#f5f3ee` paper; the sheet `#fbfaf7` raised; wells `#efece5` sunk | `color.light.*` |
-| Ink | `#1d2125`; secondary `#4a4f55`; faint `#676b70` | `color.light.ink`, `ink-soft`, `email.ink-faint` |
+| Ink | `#1d2125`; secondary `#4a4f55`; faint `#676b70` | `color.light.ink`, `ink-soft`, `ink-faint` |
 | Rules | `#d8d4cb` around the sheet; `#e9e5dc` between rows | `color.light.rule`, `rule-soft` |
 | Accent | `#006a72` teal for links, the button, the top rule; `#dcebea` behind a chip | `color.light.accent`, `accent-soft` |
 | Sans | the system sans, Inter named but never loaded | `email.font-ui` |
@@ -61,13 +61,13 @@ paper ────────────────────────�
 | Sizes | 11px labels (the floor), 12px meta, 14–15px body, 22–28px headline and counts | `text.*`, rounded to px |
 | Radius | 3px on the sheet, chips and the button | `radius.default` |
 
-**Faint ink is darker in mail.** The family's `ink-faint` is 4.1:1 on raised and 3.9:1 on paper.
-Mail sets 11–12px text that a reader cannot zoom the way a page can, so mail uses `#676b70`,
-which passes 4.5:1 on raised, paper and sunk.
+**Faint ink passes 4.5:1.** Mail sets 11–12px text a reader cannot zoom, which is how the old
+`ink-faint` (#767a7f, 3.9:1 on paper) was caught. The ruling darkened it for the whole family:
+`#676b70` now passes on raised, paper and sunk.
 
-**Signals are the watcher's.** `email.signal-fail`, `-warn` and `-ok`, each with a soft ground,
-mark state in the watcher's mail: a failed job, a ticket, a job that ran. No other mail uses
-them; the one live colour stays teal everywhere else.
+**Signals mark state.** `color.signal-fail`, `-warn` and `-ok`, each with a soft ground, are family
+colours (light and dark). In mail they mark a failed job, a ticket, a job that ran; the watcher's
+mail is their first use. They never stand in for the accent, which stays teal.
 
 ## Voices
 
@@ -83,8 +83,8 @@ headline face.
 **Agents of Interest keeps its own look in mail.** It is an editorial product with a look of its
 own on the site (newsprint paper, one vermilion, Caslon and Georgia), and its mailing carries that
 look already. It follows the rules above, and the footer rule in full (who, why, how to leave).
-What it does not share is the family's colours or the sans. Whether it should move onto them is
-an open question in `decisions.md`.
+What it does not share is the family's colours or the sans, and that is ruled (2026-12-14): its
+mail matches its site.
 
 **Recordbench**, when it first mails, takes "Recordbench" in Didot as the wordmark and Iowan for a
 headline, on the same anatomy.

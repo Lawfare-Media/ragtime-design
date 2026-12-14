@@ -1,4 +1,4 @@
-/* @lawfare/ragtime-design v0.4.0 · generated from tokens/family.json · do not edit */
+/* @lawfare/ragtime-design v0.5.0 · generated from tokens/family.json · do not edit */
 /*
  * RAGtime family tokens. Generated from tokens/family.json in Lawfare-Media/ragtime-design.
  * Do not edit: change the source, run `task build`, re-vendor.
@@ -13,7 +13,7 @@
   --rt-accent-soft: #dcebea; /* Selection, current row, quiet highlight. */
   --rt-ink: #1d2125; /* Body text and headings. */
   --rt-ink-soft: #4a4f55; /* Secondary text, nav links. */
-  --rt-ink-faint: #767a7f; /* Metadata, separators, placeholders. */
+  --rt-ink-faint: #676b70; /* Metadata, separators, placeholders. 4.5:1 or better on raised, paper and sunk (was #767a7f, 3.9:1 on paper; ruled 2026-12-14). */
   --rt-rule: #d8d4cb; /* Hairlines. Warm, never blue-grey. */
   --rt-rule-soft: #e9e5dc; /* Rules inside a raised surface. */
   --rt-paper: #f5f3ee; /* The page. Chrome paints this, never white. */
@@ -21,6 +21,12 @@
   --rt-sunk: #efece5; /* Wells, inputs, table stripes. */
   --rt-press: #e8e1cf; /* Display surface: Recordbench front page, hero bands. */
   --rt-desk: #ddd9d0; /* What the paper lies on. */
+  --rt-signal-fail: #a3321f; /* Failed, missed, paged. 6.6:1 on raised; white text on it too. */
+  --rt-signal-fail-soft: #f6e3de;
+  --rt-signal-warn: #7f5600; /* Needs a look: a ticket, a warning. 5.4:1 on its soft ground. */
+  --rt-signal-warn-soft: #f4ead2;
+  --rt-signal-ok: #2c6a45; /* Ran and reported. 5.4:1 on its soft ground. */
+  --rt-signal-ok-soft: #e0ede4;
   --rt-font-ui: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; /* All chrome: bars, buttons, labels, metadata. */
   --rt-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; /* Docket numbers, ids, dates. */
   --rt-font-garamond: 'EB Garamond', Garamond, 'Times New Roman', serif; /* RAGtime voice. */
@@ -61,7 +67,7 @@
   --rt-accent-soft: #1d3233;
   --rt-ink: #e6e3dc;
   --rt-ink-soft: #b4b1aa;
-  --rt-ink-faint: #85837d;
+  --rt-ink-faint: #918f89; /* 4.5:1 or better on dark paper, raised and sunk (was #85837d, 4.1:1 on raised). */
   --rt-rule: #33383c;
   --rt-rule-soft: #262a2d;
   --rt-paper: #16191b;
@@ -69,4 +75,10 @@
   --rt-sunk: #111416; /* Darker than paper, as in light mode: sunk means recessed. */
   --rt-press: #131416;
   --rt-desk: #0c0e10;
+  --rt-signal-fail: #e58a74;
+  --rt-signal-fail-soft: #3a221d;
+  --rt-signal-warn: #dcaa52;
+  --rt-signal-warn-soft: #342a19;
+  --rt-signal-ok: #7fc59c;
+  --rt-signal-ok-soft: #1b3125;
 }
