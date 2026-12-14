@@ -7,10 +7,10 @@ tasks:
       - node scripts/build.mjs
 
   check:
-    desc: The gate. dist/ must be exactly what the source generates.
+    desc: The gate. dist/ and the icon sheet must be exactly what the source generates.
     cmds:
       - node scripts/build.mjs
-      - git diff --exit-code -- dist/
+      - git diff --exit-code -- dist/ design/cards/icon-vocabulary.html
       - node scripts/check-cards.mjs
 
   status:

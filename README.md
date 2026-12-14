@@ -18,8 +18,9 @@ display and reading type.
 ```
 tokens/family.json   the one source of truth
 fonts/               faces the family ships (Inter, OFL), copied into dist/fonts/ by the build
+icons/               the icon vocabulary's source (vocabulary.json) and the vendored Lucide drawings
 dist/                generated and committed: family.css, family-fonts.css, family.tailwind.css,
-                     family-actions.css, family.json, fonts/
+                     family-actions.css, family.json, icons.json, icons.svg, fonts/
 design/              mirror of the Claude Design project "RAGtime Family": index.html, cards/
 design/fixtures.json the only investigation names a mockup may show (the repo is public)
 docs/email.md        the rules for mail every family system sends, and how it is sent
@@ -105,6 +106,71 @@ Svelte:
 Not for a page's one primary action, which stays a visible, labelled button. A destructive action
 still goes through its confirmation, and a hidden icon is never the only way to do something on
 touch.
+
+## Icons
+
+One vocabulary of stroked line icons for the family: 24-unit grid, stroke 2, round caps and
+joins, `currentColor`. Ruled 2026-12-14; see `docs/decisions.md`, *icon vocabulary*. The contact
+sheet `design/cards/icon-vocabulary.html` shows every icon with its name and meaning.
+
+| File | Holds |
+|---|---|
+| `icons.json` | `icons` (name to `{title, nodes, source}`, each node an SVG element as `[tag, attributes]`), `viewBox`, the drawing `attributes`, the five maps `steps`, `surfaces`, `status`, `makers`, `reach`, and the `acts` list |
+| `icons.svg` | a sprite: one `<symbol id="rt-icon-NAME">` per icon, with its `<title>` |
+| `icons-LICENSE.txt` | Lucide's licence, which the drawings marked `lucide:*` are under |
+
+The maps are fixed: a step, surface, status, maker or reach always shows its own icon. An
+elemental or app names one act in its registry's `icon` field; a name that is missing or not in
+`acts` falls back to its step's icon. Every icon stands beside its words or carries an
+accessible label, and no colour goes inside an icon.
+
+React:
+
+```jsx
+import icons from '@lawfare/ragtime-design/icons.json';
+
+export function Icon({ name, label, size = 16 }) {
+  const icon = icons.icons[name];
+  if (!icon) return null;
+  return (
+    <svg viewBox={icons.viewBox} width={size} height={size} {...icons.attributes}
+         role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : true}>
+      {icon.nodes.map(([Tag, attrs], i) => <Tag key={i} {...attrs} />)}
+    </svg>
+  );
+}
+
+// An elemental's icon, falling back to its step's:
+const iconOf = (el) => (icons.acts.includes(el.icon) ? el.icon : icons.steps[el.step]);
+```
+
+`attributes` uses SVG's own names (`stroke-width`); React accepts them in JSX spread as written,
+or map them to camelCase if the linter asks.
+
+Svelte:
+
+```svelte
+<script>
+  import icons from '@lawfare/ragtime-design/icons.json';
+  let { name, label = undefined, size = 16 } = $props();
+  const icon = $derived(icons.icons[name]);
+</script>
+
+{#if icon}
+  <svg viewBox={icons.viewBox} width={size} height={size} {...icons.attributes}
+       role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'}>
+    {#each icon.nodes as [tag, attrs]}<svelte:element this={tag} {...attrs} />{/each}
+  </svg>
+{/if}
+```
+
+Or, with the sprite served once on the page: `<svg aria-hidden="true"><use href="#rt-icon-search"/></svg>`.
+
+To add an act: add it to `icons/vocabulary.json` with its one-line `title` and either a `lucide`
+name or `nodes` of its own on the 24-unit grid, add it to `acts`, and run
+`node scripts/vendor-icons.mjs <unpacked lucide-static package>` if it names a Lucide icon not yet
+vendored. `task build` refuses a name used twice, a drawing used twice, a missing title or any
+colour inside an icon.
 
 ## Pulling from Claude Design
 

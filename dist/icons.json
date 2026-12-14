@@ -1,0 +1,2746 @@
+{
+ "$description": "RAGtime family icon vocabulary. Generated from icons/vocabulary.json in Lawfare-Media/ragtime-design; do not edit. Each icon is a list of SVG elements [tag, attributes] on a 24-unit grid, drawn with the attributes below. Rules: docs/decisions.md, Icon vocabulary.",
+ "version": "0.6.0",
+ "viewBox": "0 0 24 24",
+ "attributes": {
+  "fill": "none",
+  "stroke": "currentColor",
+  "stroke-width": "2",
+  "stroke-linecap": "round",
+  "stroke-linejoin": "round"
+ },
+ "license": "Drawings marked lucide:* are from Lucide 1.91.0 (ISC licence; Feather-derived icons MIT), see icons-LICENSE.txt.",
+ "steps": {
+  "find": "step-find",
+  "read": "step-read",
+  "capture": "step-capture",
+  "claim": "step-claim",
+  "organize": "step-organize",
+  "review": "step-review",
+  "write": "step-write",
+  "share": "step-share",
+  "agents": "step-agents",
+  "set-up": "step-set-up"
+ },
+ "surfaces": {
+  "web": "surface-web",
+  "window": "surface-window",
+  "cli": "surface-cli",
+  "task": "surface-task",
+  "api": "surface-api",
+  "mcp": "surface-mcp",
+  "channel": "surface-channel"
+ },
+ "status": {
+  "exists": "status-available",
+  "half-built": "status-partly-built",
+  "specified": "status-planned",
+  "wanted": "status-wanted",
+  "retiring": "status-retiring"
+ },
+ "makers": {
+  "recordbench": "maker-recordbench",
+  "lace": "maker-lace",
+  "other": "maker-other"
+ },
+ "reach": {
+  "both": "reach-both",
+  "person-only": "reach-person-only",
+  "agent-only": "reach-agent-only",
+  "program-only": "reach-program-only",
+  "nobody": "reach-nobody"
+ },
+ "acts": [
+  "search",
+  "search-record",
+  "filter",
+  "rank",
+  "docket",
+  "ask-ai",
+  "capture",
+  "upload",
+  "watch-change",
+  "verify",
+  "read",
+  "quote",
+  "fact",
+  "note",
+  "history",
+  "verdict",
+  "trust",
+  "inbox",
+  "check",
+  "graph",
+  "collection",
+  "table",
+  "count",
+  "measure",
+  "tags",
+  "chronology",
+  "case",
+  "ask-person",
+  "guidance",
+  "draft",
+  "publish",
+  "cite",
+  "export",
+  "desk",
+  "investigation",
+  "ask-agent",
+  "session",
+  "helpers",
+  "context",
+  "permission",
+  "message",
+  "journal",
+  "status",
+  "notification",
+  "phone",
+  "terminal",
+  "view",
+  "side-page",
+  "worktree",
+  "server",
+  "sign-in",
+  "invite",
+  "settings",
+  "tour"
+ ],
+ "fallback": "An elemental or app whose icon is absent or not in acts shows its step icon.",
+ "icons": {
+  "step-find": {
+   "title": "Find sources",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m13.56 11.747 4.332-.924"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m16 21-3.105-6.21"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m6.158 8.633 1.114 4.456"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m8 21 3.105-6.21"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "13",
+      "r": "2"
+     }
+    ]
+   ],
+   "source": "lucide:telescope"
+  },
+  "step-read": {
+   "title": "Read",
+   "nodes": [
+    [
+     "circle",
+     {
+      "cx": "6",
+      "cy": "15",
+      "r": "4"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "18",
+      "cy": "15",
+      "r": "4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2.5 13 5 7c.7-1.3 1.4-2 3-2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M21.5 13 19 7c-.7-1.3-1.5-2-3-2"
+     }
+    ]
+   ],
+   "source": "lucide:glasses"
+  },
+  "step-capture": {
+   "title": "Put sources on the record",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "20",
+      "height": "5",
+      "x": "2",
+      "y": "3",
+      "rx": "1"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M10 12h4"
+     }
+    ]
+   ],
+   "source": "lucide:archive"
+  },
+  "step-claim": {
+   "title": "Make claims from evidence",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 3v18"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m19 8 3 8a5 5 0 0 1-6 0zV7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m5 8 3 8a5 5 0 0 1-6 0zV7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 21h10"
+     }
+    ]
+   ],
+   "source": "lucide:scale"
+  },
+  "step-organize": {
+   "title": "Organize the work",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M8.3 10a.7.7 0 0 1-.626-1.079L11.4 3a.7.7 0 0 1 1.198-.043L16.3 8.9a.7.7 0 0 1-.572 1.1Z"
+     }
+    ],
+    [
+     "rect",
+     {
+      "x": "3",
+      "y": "14",
+      "width": "7",
+      "height": "7",
+      "rx": "1"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "17.5",
+      "cy": "17.5",
+      "r": "3.5"
+     }
+    ]
+   ],
+   "source": "lucide:shapes"
+  },
+  "step-review": {
+   "title": "Review and check",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "8",
+      "height": "4",
+      "x": "8",
+      "y": "2",
+      "rx": "1",
+      "ry": "1"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m9 14 2 2 4-4"
+     }
+    ]
+   ],
+   "source": "lucide:clipboard-check"
+  },
+  "step-write": {
+   "title": "Write it up",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16 8 2 22"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17.488 15H9"
+     }
+    ]
+   ],
+   "source": "lucide:feather"
+  },
+  "step-share": {
+   "title": "Share and export",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 2v13"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m16 6-4-4-4 4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"
+     }
+    ]
+   ],
+   "source": "lucide:share"
+  },
+  "step-agents": {
+   "title": "Work with an agent",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 2v4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M22 4h-4"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "4",
+      "cy": "20",
+      "r": "2"
+     }
+    ]
+   ],
+   "source": "lucide:sparkles"
+  },
+  "step-set-up": {
+   "title": "Set up and run",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"
+     }
+    ]
+   ],
+   "source": "lucide:wrench"
+  },
+  "surface-web": {
+   "title": "On the bench, in a web browser",
+   "nodes": [
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "12",
+      "r": "10"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 12h20"
+     }
+    ]
+   ],
+   "source": "lucide:globe"
+  },
+  "surface-window": {
+   "title": "In Lace's window",
+   "nodes": [
+    [
+     "rect",
+     {
+      "x": "2",
+      "y": "4",
+      "width": "20",
+      "height": "16",
+      "rx": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M14 4v4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M18 4v4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 8h20"
+     }
+    ]
+   ],
+   "source": "lucide:app-window"
+  },
+  "surface-cli": {
+   "title": "A command typed at the command line",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 19h8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m4 17 6-6-6-6"
+     }
+    ]
+   ],
+   "source": "lucide:terminal"
+  },
+  "surface-task": {
+   "title": "A task run by the project's task runner",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "8",
+      "height": "8",
+      "x": "3",
+      "y": "3",
+      "rx": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 11v4a2 2 0 0 0 2 2h4"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "8",
+      "height": "8",
+      "x": "13",
+      "y": "13",
+      "rx": "2"
+     }
+    ]
+   ],
+   "source": "lucide:workflow"
+  },
+  "surface-api": {
+   "title": "A route that programs call",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"
+     }
+    ]
+   ],
+   "source": "lucide:braces"
+  },
+  "surface-mcp": {
+   "title": "A tool an agent can call",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 22v-5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 8V2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9 8V2"
+     }
+    ]
+   ],
+   "source": "lucide:plug"
+  },
+  "surface-channel": {
+   "title": "A message pushed into an agent's session",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 3v12"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m8 11 4 4 4-4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-4"
+     }
+    ]
+   ],
+   "source": "lucide:import"
+  },
+  "status-available": {
+   "title": "Available: you can use it today",
+   "nodes": [
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "12",
+      "r": "10"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m16 9-5.5 5.5L8 12"
+     }
+    ]
+   ],
+   "source": "lucide:circle-check"
+  },
+  "status-partly-built": {
+   "title": "Partly built: some of it is there, not yet joined up",
+   "nodes": [
+    [
+     "rect",
+     {
+      "x": "2",
+      "y": "6",
+      "width": "20",
+      "height": "8",
+      "rx": "1"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 14v7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 14v7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 3v3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 3v3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M10 14 2.3 6.3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m14 6 7.7 7.7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m8 6 8 8"
+     }
+    ]
+   ],
+   "source": "lucide:construction"
+  },
+  "status-planned": {
+   "title": "Planned: written down, not yet built",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M10.1 2.182a10 10 0 0 1 3.8 0"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M13.9 21.818a10 10 0 0 1-3.8 0"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17.609 3.721a10 10 0 0 1 2.69 2.7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2.182 13.9a10 10 0 0 1 0-3.8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20.279 17.609a10 10 0 0 1-2.7 2.69"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M21.818 10.1a10 10 0 0 1 0 3.8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3.721 6.391a10 10 0 0 1 2.7-2.69"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M6.391 20.279a10 10 0 0 1-2.69-2.7"
+     }
+    ]
+   ],
+   "source": "lucide:circle-dashed"
+  },
+  "status-wanted": {
+   "title": "Wanted: someone asked for it, nothing describes it yet",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9 18h6"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M10 22h4"
+     }
+    ]
+   ],
+   "source": "lucide:lightbulb"
+  },
+  "status-retiring": {
+   "title": "Being retired: still works, marked to go",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 9V3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m15 6-3 3-3-3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16 17a4 4 0 0 0-8 0"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m19.07 9.93-1.41 1.41"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 17h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 17h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M22 21H2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m4.93 9.93 1.41 1.41"
+     }
+    ]
+   ],
+   "source": "lucide:sunset"
+  },
+  "maker-recordbench": {
+   "title": "Made by Recordbench, the research bench",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "8",
+      "height": "18",
+      "x": "3",
+      "y": "3",
+      "rx": "1"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 3v18"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z"
+     }
+    ]
+   ],
+   "source": "lucide:library-big"
+  },
+  "maker-lace": {
+   "title": "Made by Lace, the app on your own computer",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "18",
+      "height": "12",
+      "x": "3",
+      "y": "4",
+      "rx": "2",
+      "ry": "2"
+     }
+    ],
+    [
+     "line",
+     {
+      "x1": "2",
+      "x2": "22",
+      "y1": "20",
+      "y2": "20"
+     }
+    ]
+   ],
+   "source": "lucide:laptop-minimal"
+  },
+  "maker-other": {
+   "title": "Made by another system",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 22V12"
+     }
+    ],
+    [
+     "polyline",
+     {
+      "points": "3.29 7 12 12 20.71 7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m7.5 4.27 9 5.15"
+     }
+    ]
+   ],
+   "source": "lucide:package"
+  },
+  "reach-both": {
+   "title": "A person and an agent can each do it",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m11 17 2 2a1 1 0 1 0 3-3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m21 3 1 11h-2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 4h8"
+     }
+    ]
+   ],
+   "source": "lucide:handshake"
+  },
+  "reach-person-only": {
+   "title": "Only a person can do it",
+   "nodes": [
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "8",
+      "r": "5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 21a8 8 0 0 0-16 0"
+     }
+    ]
+   ],
+   "source": "lucide:user-round"
+  },
+  "reach-agent-only": {
+   "title": "Only an agent can do it",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 8V4H8"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "16",
+      "height": "12",
+      "x": "4",
+      "y": "8",
+      "rx": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 14h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 14h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 13v2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9 13v2"
+     }
+    ]
+   ],
+   "source": "lucide:bot"
+  },
+  "reach-program-only": {
+   "title": "Only a program can do it, through a route",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 20v2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 2v2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 20v2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 2v2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 12h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 17h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 7h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 12h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 17h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 7h2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 20v2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 2v2"
+     }
+    ],
+    [
+     "rect",
+     {
+      "x": "4",
+      "y": "4",
+      "width": "16",
+      "height": "16",
+      "rx": "2"
+     }
+    ],
+    [
+     "rect",
+     {
+      "x": "8",
+      "y": "8",
+      "width": "8",
+      "height": "8",
+      "rx": "1"
+     }
+    ]
+   ],
+   "source": "lucide:cpu"
+  },
+  "reach-nobody": {
+   "title": "Nobody can do it yet",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M5 22h14"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M5 2h14"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"
+     }
+    ]
+   ],
+   "source": "lucide:hourglass"
+  },
+  "search": {
+   "title": "Search a corpus for words or meaning",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m21 21-4.34-4.34"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "11",
+      "cy": "11",
+      "r": "8"
+     }
+    ]
+   ],
+   "source": "lucide:search"
+  },
+  "search-record": {
+   "title": "Search what the investigation already holds",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M21 5H3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M10 12H3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M10 19H3"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "17",
+      "cy": "15",
+      "r": "3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m21 19-1.9-1.9"
+     }
+    ]
+   ],
+   "source": "lucide:text-search"
+  },
+  "filter": {
+   "title": "Run a saved filter over the court records",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M10 20a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341L21.74 4.67A1 1 0 0 0 21 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14z"
+     }
+    ]
+   ],
+   "source": "lucide:funnel"
+  },
+  "rank": {
+   "title": "Rank candidates, keep some, set others aside",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m3 16 4 4 4-4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 20V4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M11 4h10"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M11 8h7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M11 12h4"
+     }
+    ]
+   ],
+   "source": "lucide:arrow-down-wide-narrow"
+  },
+  "docket": {
+   "title": "A court docket: the list of what was filed",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M15 12h-5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 8h-5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M19 17V5a2 2 0 0 0-2-2H4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"
+     }
+    ]
+   ],
+   "source": "lucide:scroll-text"
+  },
+  "ask-ai": {
+   "title": "Ask for an AI answer drawn from a corpus",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 18V5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17.996 5.125a4 4 0 0 1 2.526 5.77"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M18 18a4 4 0 0 0 2-7.465"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M6 18a4 4 0 0 1-2-7.465"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M6.004 5.125a4 4 0 0 0-2.526 5.77"
+     }
+    ]
+   ],
+   "source": "lucide:brain"
+  },
+  "capture": {
+   "title": "Capture a source onto the record",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M14 2v5a1 1 0 0 0 1 1h5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 18v-6"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m9 15 3 3 3-3"
+     }
+    ]
+   ],
+   "source": "lucide:file-down"
+  },
+  "upload": {
+   "title": "Bring in a file from outside",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 3v12"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m17 8-5-5-5 5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+     }
+    ]
+   ],
+   "source": "lucide:upload"
+  },
+  "watch-change": {
+   "title": "Watch sources for change",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M19.07 4.93A10 10 0 0 0 6.99 3.34"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M4 6h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2.29 9.62a10 10 0 1 0 19.02-1.27"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16.24 7.76a6 6 0 1 0-8.01 8.91"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 18h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17.99 11.66a6 6 0 0 1-2.22 5.01"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "12",
+      "r": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m13.41 10.59 5.66-5.66"
+     }
+    ]
+   ],
+   "source": "lucide:radar"
+  },
+  "verify": {
+   "title": "Compare a saved copy with its source again",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9 10h6"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 13V7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9 17h6"
+     }
+    ]
+   ],
+   "source": "lucide:file-diff"
+  },
+  "read": {
+   "title": "Read a document or the investigation",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 5v16"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+     }
+    ]
+   ],
+   "source": "lucide:book-open"
+  },
+  "quote": {
+   "title": "Quote a passage, word for word",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+     }
+    ]
+   ],
+   "source": "lucide:quote"
+  },
+  "fact": {
+   "title": "Assert a fact that rests on evidence",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M5 22h14"
+     }
+    ]
+   ],
+   "source": "lucide:stamp"
+  },
+  "note": {
+   "title": "Write or keep a note",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M21 9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 3v5a1 1 0 0 0 1 1h5"
+     }
+    ]
+   ],
+   "source": "lucide:sticky-note"
+  },
+  "history": {
+   "title": "Revise or take back, with the history kept",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 3v5h5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 7v5l4 2"
+     }
+    ]
+   ],
+   "source": "lucide:rotate-ccw, with clock hands (lucide's earlier history icon)"
+  },
+  "verdict": {
+   "title": "Record a verdict: endorse, reject or answer",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m14 13-8.381 8.38a1 1 0 0 1-3.001-3l8.384-8.381"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m16 16 6-6"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m21.5 10.5-8-8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m8 8 6-6"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m8.5 7.5 8 8"
+     }
+    ]
+   ],
+   "source": "lucide:gavel"
+  },
+  "trust": {
+   "title": "Raise how far work can be relied on, in tiers",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m9 12 2 2 4-4"
+     }
+    ]
+   ],
+   "source": "lucide:shield-check"
+  },
+  "inbox": {
+   "title": "What waits for you to look at",
+   "nodes": [
+    [
+     "polyline",
+     {
+      "points": "22 12 16 12 14 15 10 15 8 12 2 12"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11"
+     }
+    ]
+   ],
+   "source": "lucide:inbox"
+  },
+  "check": {
+   "title": "Go through a list of things to check",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M13 5h8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M13 12h8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M13 19h8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m3 17 2 2 4-4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m3 7 2 2 4-4"
+     }
+    ]
+   ],
+   "source": "lucide:list-checks"
+  },
+  "graph": {
+   "title": "See how records connect",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m13.11 7.664 1.78 2.672"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m14.162 12.788-3.324 1.424"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m20 4-6.06 1.515"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 3v16a2 2 0 0 0 2 2h16"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "6",
+      "r": "2"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "16",
+      "cy": "12",
+      "r": "2"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "9",
+      "cy": "15",
+      "r": "2"
+     }
+    ]
+   ],
+   "source": "lucide:chart-network"
+  },
+  "collection": {
+   "title": "Gather records into a folder",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+     }
+    ]
+   ],
+   "source": "lucide:folder"
+  },
+  "table": {
+   "title": "Lay records out as a table",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 3v18"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "18",
+      "height": "18",
+      "x": "3",
+      "y": "3",
+      "rx": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 9h18"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 15h18"
+     }
+    ]
+   ],
+   "source": "lucide:table"
+  },
+  "count": {
+   "title": "Count records by category",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M3 3v16a2 2 0 0 0 2 2h16"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M18 17V9"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M13 17V5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 17v-3"
+     }
+    ]
+   ],
+   "source": "lucide:chart-column"
+  },
+  "measure": {
+   "title": "Measure coverage, support or spend",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m12 14 4-4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3.34 19a10 10 0 1 1 17.32 0"
+     }
+    ]
+   ],
+   "source": "lucide:gauge"
+  },
+  "tags": {
+   "title": "Agreed labels and names for the team",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "10.5",
+      "cy": "6.5",
+      "r": ".5",
+      "fill": "currentColor"
+     }
+    ]
+   ],
+   "source": "lucide:tags"
+  },
+  "chronology": {
+   "title": "Put facts in date order",
+   "nodes": [
+    [
+     "rect",
+     {
+      "x": "3",
+      "y": "3",
+      "width": "18",
+      "height": "18",
+      "rx": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16 2v3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3 9h18"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 2v3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 13h-6"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M13 17H7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 13h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M17 17h.01"
+     }
+    ]
+   ],
+   "source": "lucide:calendar-range"
+  },
+  "case": {
+   "title": "Assemble a case record",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "20",
+      "height": "14",
+      "x": "2",
+      "y": "6",
+      "rx": "2"
+     }
+    ]
+   ],
+   "source": "lucide:briefcase"
+  },
+  "ask-person": {
+   "title": "Put a question to a person",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 17h.01"
+     }
+    ]
+   ],
+   "source": "lucide:message-circle-question-mark"
+  },
+  "guidance": {
+   "title": "Say how a session should work the material",
+   "nodes": [
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "12",
+      "r": "10"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"
+     }
+    ]
+   ],
+   "source": "lucide:compass"
+  },
+  "draft": {
+   "title": "Write a piece, memo or reading from the record",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M14.487 7.858A1 1 0 0 1 14 7V2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 18h1"
+     }
+    ]
+   ],
+   "source": "lucide:file-pen-line"
+  },
+  "publish": {
+   "title": "Publish to readers",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M15 18h-5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M18 14h-8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "8",
+      "height": "4",
+      "x": "10",
+      "y": "6",
+      "rx": "1"
+     }
+    ]
+   ],
+   "source": "lucide:newspaper"
+  },
+  "cite": {
+   "title": "Extract or follow citations",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M16 5a4 3 0 0 0-8 0c0 4 8 3 8 7a4 3 0 0 1-8 0"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 19a4 3 0 0 0 8 0c0-4-8-3-8-7a4 3 0 0 1 8 0"
+     }
+    ]
+   ],
+   "source": "lucide:section"
+  },
+  "export": {
+   "title": "Export a file for another tool",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 15V3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "m7 10 5 5 5-5"
+     }
+    ]
+   ],
+   "source": "lucide:download"
+  },
+  "desk": {
+   "title": "Arrange the panels you see",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "7",
+      "height": "9",
+      "x": "3",
+      "y": "3",
+      "rx": "1"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "7",
+      "height": "5",
+      "x": "14",
+      "y": "3",
+      "rx": "1"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "7",
+      "height": "9",
+      "x": "14",
+      "y": "12",
+      "rx": "1"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "7",
+      "height": "5",
+      "x": "3",
+      "y": "16",
+      "rx": "1"
+     }
+    ]
+   ],
+   "source": "lucide:layout-dashboard"
+  },
+  "investigation": {
+   "title": "Start or open an investigation",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M10 21H2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M10 3H7a2 2 0 0 0-2 2v16"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M14 12h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M22 21h-3"
+     }
+    ]
+   ],
+   "source": "lucide:door-open"
+  },
+  "ask-agent": {
+   "title": "Ask an agent and read its answer",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 11h10"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 15h6"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 7h8"
+     }
+    ]
+   ],
+   "source": "lucide:message-square-text"
+  },
+  "session": {
+   "title": "Start or resume an agent session",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+     }
+    ]
+   ],
+   "source": "lucide:play"
+  },
+  "helpers": {
+   "title": "Several agents, each on one part of a job",
+   "nodes": [
+    [
+     "rect",
+     {
+      "x": "16",
+      "y": "16",
+      "width": "6",
+      "height": "6",
+      "rx": "1"
+     }
+    ],
+    [
+     "rect",
+     {
+      "x": "2",
+      "y": "16",
+      "width": "6",
+      "height": "6",
+      "rx": "1"
+     }
+    ],
+    [
+     "rect",
+     {
+      "x": "9",
+      "y": "2",
+      "width": "6",
+      "height": "6",
+      "rx": "1"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 12V8"
+     }
+    ]
+   ],
+   "source": "lucide:network"
+  },
+  "context": {
+   "title": "What a session is told and can reach",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+     }
+    ]
+   ],
+   "source": "lucide:layers"
+  },
+  "permission": {
+   "title": "Allow, decline or set a rule for an action",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "16.5",
+      "cy": "7.5",
+      "r": ".5",
+      "fill": "currentColor"
+     }
+    ]
+   ],
+   "source": "lucide:key-round"
+  },
+  "message": {
+   "title": "Send words to a session",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M20.7 3.3 9.34 14.66"
+     }
+    ]
+   ],
+   "source": "lucide:send"
+  },
+  "journal": {
+   "title": "A full log of what a session did",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M2 6h4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 10h4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 14h4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2 18h4"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "16",
+      "height": "20",
+      "x": "4",
+      "y": "2",
+      "rx": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9.5 8h5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9.5 12H16"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9.5 16H14"
+     }
+    ]
+   ],
+   "source": "lucide:notebook-text"
+  },
+  "status": {
+   "title": "How a session is doing, at a glance",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+     }
+    ]
+   ],
+   "source": "lucide:activity"
+  },
+  "notification": {
+   "title": "An alert when something needs you",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M10.268 21a2 2 0 0 0 3.464 0"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"
+     }
+    ]
+   ],
+   "source": "lucide:bell"
+  },
+  "phone": {
+   "title": "Follow and answer from a phone",
+   "nodes": [
+    [
+     "rect",
+     {
+      "x": "6",
+      "y": "2",
+      "width": "12",
+      "height": "20",
+      "rx": "2",
+      "ry": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 18h.01"
+     }
+    ]
+   ],
+   "source": "lucide:smartphone"
+  },
+  "terminal": {
+   "title": "Type into a session's own terminal",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M10 8h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 12h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M14 8h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16 12h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M18 8h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M6 8h.01"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M7 16h10"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 12h.01"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "20",
+      "height": "16",
+      "x": "2",
+      "y": "4",
+      "rx": "2"
+     }
+    ]
+   ],
+   "source": "lucide:keyboard"
+  },
+  "view": {
+   "title": "Look on without changing anything",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "12",
+      "cy": "12",
+      "r": "3"
+     }
+    ]
+   ],
+   "source": "lucide:eye"
+  },
+  "side-page": {
+   "title": "Open a page beside your work",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "18",
+      "height": "18",
+      "x": "3",
+      "y": "3",
+      "rx": "2"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 3v18"
+     }
+    ]
+   ],
+   "source": "lucide:panel-right"
+  },
+  "worktree": {
+   "title": "A code project or a separate working copy",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M18 19a5 5 0 0 1-5-5v8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "13",
+      "cy": "12",
+      "r": "2"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "20",
+      "cy": "19",
+      "r": "2"
+     }
+    ]
+   ],
+   "source": "lucide:folder-git-2"
+  },
+  "server": {
+   "title": "A server, hosted or on this computer",
+   "nodes": [
+    [
+     "rect",
+     {
+      "width": "20",
+      "height": "8",
+      "x": "2",
+      "y": "2",
+      "rx": "2",
+      "ry": "2"
+     }
+    ],
+    [
+     "rect",
+     {
+      "width": "20",
+      "height": "8",
+      "x": "2",
+      "y": "14",
+      "rx": "2",
+      "ry": "2"
+     }
+    ],
+    [
+     "line",
+     {
+      "x1": "6",
+      "x2": "6.01",
+      "y1": "6",
+      "y2": "6"
+     }
+    ],
+    [
+     "line",
+     {
+      "x1": "6",
+      "x2": "6.01",
+      "y1": "18",
+      "y2": "18"
+     }
+    ]
+   ],
+   "source": "lucide:server"
+  },
+  "sign-in": {
+   "title": "Sign in",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "m10 17 5-5-5-5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 12H3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"
+     }
+    ]
+   ],
+   "source": "lucide:log-in"
+  },
+  "invite": {
+   "title": "Give a person access",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+     }
+    ],
+    [
+     "circle",
+     {
+      "cx": "9",
+      "cy": "7",
+      "r": "4"
+     }
+    ],
+    [
+     "line",
+     {
+      "x1": "19",
+      "x2": "19",
+      "y1": "8",
+      "y2": "14"
+     }
+    ],
+    [
+     "line",
+     {
+      "x1": "22",
+      "x2": "16",
+      "y1": "11",
+      "y2": "11"
+     }
+    ]
+   ],
+   "source": "lucide:user-plus"
+  },
+  "settings": {
+   "title": "Set a limit or a preference",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M10 5H3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 19H3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M14 3v4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M16 17v4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M21 12h-9"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M21 19h-5"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M21 5h-7"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 10v4"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M8 12H3"
+     }
+    ]
+   ],
+   "source": "lucide:sliders-horizontal"
+  },
+  "tour": {
+   "title": "A guided walk through the app",
+   "nodes": [
+    [
+     "path",
+     {
+      "d": "M12 13v8"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M12 3v3"
+     }
+    ],
+    [
+     "path",
+     {
+      "d": "M2.354 10.354a1.207 1.207 0 0 1 0-1.708l2.06-2.06A2 2 0 0 1 5.828 6h12.344a2 2 0 0 1 1.414.586l2.06 2.06a1.207 1.207 0 0 1 0 1.708l-2.06 2.06a2 2 0 0 1-1.414.586H5.828a2 2 0 0 1-1.414-.586z"
+     }
+    ]
+   ],
+   "source": "lucide:signpost"
+  }
+ }
+}
