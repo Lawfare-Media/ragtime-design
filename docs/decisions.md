@@ -3,7 +3,24 @@
 Newest first. A decision made in a Claude Design chat or a meeting is recorded here, because those
 are not kept.
 
-## 2026-12-14 — email (proposed, not yet ruled), v0.4.0
+## 2026-12-14 — email ruled, v0.5.0
+
+Thomas, the same day, on the three questions the v0.4.0 entry left open:
+
+- **Signals are family colours.** `signal-fail`, `signal-warn` and `signal-ok`, each with a
+  `-soft` ground, move from `email` into `color.light` and `color.dark`, for state in any product.
+  Dark values, chosen to pass 5.7:1 or better on dark raised: fail `#e58a74`, warn `#dcaa52`, ok
+  `#7fc59c`, on soft `#3a221d`, `#342a19`, `#1b3125`. The accent stays the one colour for links,
+  focus and the current place. Recordbench's own tone colours stay product-local, as before.
+- **Agents of Interest keeps its own look in mail** (newsprint, vermilion, Caslon), as on its site.
+- **Faint ink is darker everywhere.** `color.light.ink-faint` goes from `#767a7f` (3.9:1 on paper)
+  to `#676b70`, and `email.ink-faint` is removed. Following the same ruling, `color.dark.ink-faint`
+  goes from `#85837d` (4.1:1 on dark raised) to `#918f89`, which passes on dark paper, raised and
+  sunk.
+
+Every product that imports `family.css` gets the darker faint ink on its next bump.
+
+## 2026-12-14 — email, v0.4.0 (proposed, ruled the same day; see above)
 
 Thomas, the same day: the watch mails are plain, unformatted Markdown; *uplevel them, and develop
 branding within the design system for the mail each system sends.* The rules are `docs/email.md`;

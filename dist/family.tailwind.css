@@ -1,4 +1,4 @@
-/* @lawfare/ragtime-design v0.4.0 · generated from tokens/family.json · do not edit */
+/* @lawfare/ragtime-design v0.5.0 · generated from tokens/family.json · do not edit */
 /*
  * RAGtime family tokens as a Tailwind v4 theme. Import after family.css.
  * Generated from tokens/family.json in Lawfare-Media/ragtime-design. Do not edit.
@@ -17,6 +17,12 @@
   --color-rt-sunk: var(--rt-sunk);
   --color-rt-press: var(--rt-press);
   --color-rt-desk: var(--rt-desk);
+  --color-rt-signal-fail: var(--rt-signal-fail);
+  --color-rt-signal-fail-soft: var(--rt-signal-fail-soft);
+  --color-rt-signal-warn: var(--rt-signal-warn);
+  --color-rt-signal-warn-soft: var(--rt-signal-warn-soft);
+  --color-rt-signal-ok: var(--rt-signal-ok);
+  --color-rt-signal-ok-soft: var(--rt-signal-ok-soft);
   --font-rt-ui: var(--rt-font-ui);
   --font-rt-mono: var(--rt-font-mono);
   --font-rt-garamond: var(--rt-font-garamond);

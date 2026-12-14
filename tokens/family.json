@@ -1,6 +1,6 @@
 {
   "$description": "RAGtime family design tokens. The one source of truth: edit this file, run `task build`, never edit dist/ by hand. Values are round 1 proposals (2026-10-15), see docs/decisions.md.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "color": {
     "light": {
       "accent": {
@@ -20,8 +20,8 @@
         "note": "Secondary text, nav links."
       },
       "ink-faint": {
-        "value": "#767a7f",
-        "note": "Metadata, separators, placeholders."
+        "value": "#676b70",
+        "note": "Metadata, separators, placeholders. 4.5:1 or better on raised, paper and sunk (was #767a7f, 3.9:1 on paper; ruled 2026-12-14)."
       },
       "rule": {
         "value": "#d8d4cb",
@@ -50,6 +50,27 @@
       "desk": {
         "value": "#ddd9d0",
         "note": "What the paper lies on."
+      },
+      "signal-fail": {
+        "value": "#a3321f",
+        "note": "Failed, missed, paged. 6.6:1 on raised; white text on it too."
+      },
+      "signal-fail-soft": {
+        "value": "#f6e3de"
+      },
+      "signal-warn": {
+        "value": "#7f5600",
+        "note": "Needs a look: a ticket, a warning. 5.4:1 on its soft ground."
+      },
+      "signal-warn-soft": {
+        "value": "#f4ead2"
+      },
+      "signal-ok": {
+        "value": "#2c6a45",
+        "note": "Ran and reported. 5.4:1 on its soft ground."
+      },
+      "signal-ok-soft": {
+        "value": "#e0ede4"
       }
     },
     "dark": {
@@ -66,7 +87,8 @@
         "value": "#b4b1aa"
       },
       "ink-faint": {
-        "value": "#85837d"
+        "value": "#918f89",
+        "note": "4.5:1 or better on dark paper, raised and sunk (was #85837d, 4.1:1 on raised)."
       },
       "rule": {
         "value": "#33383c"
@@ -89,6 +111,24 @@
       },
       "desk": {
         "value": "#0c0e10"
+      },
+      "signal-fail": {
+        "value": "#e58a74"
+      },
+      "signal-fail-soft": {
+        "value": "#3a221d"
+      },
+      "signal-warn": {
+        "value": "#dcaa52"
+      },
+      "signal-warn-soft": {
+        "value": "#342a19"
+      },
+      "signal-ok": {
+        "value": "#7fc59c"
+      },
+      "signal-ok-soft": {
+        "value": "#1b3125"
       }
     }
   },
@@ -229,7 +269,7 @@
     }
   },
   "email": {
-    "$description": "Mail only (docs/email.md). A mail client reads no custom properties, loads no web fonts and is drawn light, so these are literal values a sender copies in. Every colour not listed here is color.light. Proposed 2026-12-14.",
+    "$description": "Mail only (docs/email.md). A mail client reads no custom properties, loads no web fonts and is drawn light, so these are literal values a sender copies in. Every colour is color.light, the signals included.",
     "font-ui": {
       "value": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif",
       "note": "Chrome and body. Inter is named but never loaded: mail takes the system sans."
@@ -245,31 +285,6 @@
     "width": {
       "value": "600px",
       "note": "The sheet. Narrows on a phone; held at 600 in Outlook by a conditional table."
-    },
-    "ink-faint": {
-      "value": "#676b70",
-      "note": "color.light.ink-faint (#767a7f) is under 4.5:1 on paper. Mail's small text cannot be zoomed like a page, so it takes this, which passes on raised, paper and sunk."
-    },
-    "signal-fail": {
-      "value": "#a3321f",
-      "note": "Failed, missed, paged. 6.6:1 on raised; white text on it too."
-    },
-    "signal-fail-soft": {
-      "value": "#f6e3de"
-    },
-    "signal-warn": {
-      "value": "#7f5600",
-      "note": "A ticket. 5.4:1 on its soft ground."
-    },
-    "signal-warn-soft": {
-      "value": "#f4ead2"
-    },
-    "signal-ok": {
-      "value": "#2c6a45",
-      "note": "Ran and reported. 5.4:1 on its soft ground."
-    },
-    "signal-ok-soft": {
-      "value": "#e0ede4"
     }
   }
 }
