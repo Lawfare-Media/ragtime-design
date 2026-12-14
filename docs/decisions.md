@@ -3,6 +3,25 @@
 Newest first. A decision made in a Claude Design chat or a meeting is recorded here, because those
 are not kept.
 
+## 2026-12-14 — how the family sends mail
+
+Thomas, the same day, on the plan for transactional mail: *ok great then lets do it*. Written up
+in `docs/email.md`, *Sending* and *Each repository checks the rules*.
+
+- **Every template in git, rendered by the sender's code, sent through Resend's API.** RAGtime's
+  sign-in mail moves off the accounts project's SMTP send onto the Worker, through the project's
+  Send Email hook (ragtime-worker decision 0002). So `email/ragtime/` and
+  `scripts/auth-templates.mjs`, the hand-applied templates of v0.4.0, are removed; the card's
+  samples are rendered from the Worker.
+- **Delivery comes back to the watcher** (ragtime-watch decision 0030): every send is tagged with
+  its system and stream, and Resend's bounces, complaints, failures and delays reach the
+  watcher, where a burst pages.
+- **A sending subdomain and a key per system;** Resend's suppression list left alone.
+- **DMARC:** both sending subdomains take the organisation's `p=quarantine` with no reports. A
+  record per subdomain with a reporting address is proposed in `docs/email.md`; it is a DNS
+  change, not yet made.
+- **No shared mail service.** Each sender checks the rules in its own CI.
+
 ## 2026-12-14 — email ruled, v0.5.0
 
 Thomas, the same day, on the three questions the v0.4.0 entry left open:
