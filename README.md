@@ -19,7 +19,7 @@ display and reading type.
 tokens/family.json   the one source of truth
 fonts/               faces the family ships (Inter, OFL), copied into dist/fonts/ by the build
 dist/                generated and committed: family.css, family-fonts.css, family.tailwind.css,
-                     family.json, fonts/
+                     family-actions.css, family.json, fonts/
 design/              mirror of the Claude Design project "RAGtime Family": index.html, cards/
 design/fixtures.json the only investigation names a mockup may show (the repo is public)
 docs/decisions.md    what was decided, when and why. Design chats are not a record
@@ -53,6 +53,57 @@ the exact commit.
   `@lawfare/ragtime-design/family-fonts.css` once; the woff2 is resolved relative to it from
   `dist/fonts/`. Each product's voice faces (Garamond, Schola, Iowan, Didot) stay the product's to
   load. A build that inlines CSS must copy `dist/fonts/` alongside.
+
+## Contextual actions
+
+A row's or card's secondary actions (comment, ask, copy, open) are icon-only buttons that appear
+when the row is hovered or holds keyboard focus. Where there is no hover, they show always at
+reduced emphasis. Ruled 2026-12-14; see `docs/decisions.md`. Import the CSS once, after
+`family.css`:
+
+```css
+@import '@lawfare/ragtime-design/family.css';
+@import '@lawfare/ragtime-design/family-actions.css';
+```
+
+| Class | Goes on | Does |
+|---|---|---|
+| `.rt-ctx` | the row or card | reveals its actions on `:hover` and `:focus-within`; its surface moves to `--rt-sunk` |
+| `.rt-ctx-actions` | the group of buttons | hidden at rest (opacity 0, still focusable); shown at `--rt-opacity-rest` under `hover: none` |
+| `.rt-ctx-action` | each `<button>` | an icon-only target (32px, 44px below the phone breakpoint), focus ring, and a tooltip drawn from its `aria-label` |
+
+Every `.rt-ctx-action` needs an `aria-label` with the full words. The tooltip reads the same
+attribute, so the words are written once. The icon is an inline `<svg>` marked `aria-hidden`.
+
+React:
+
+```jsx
+<li className="rt-ctx">
+  <span>{item.title}</span>
+  <span className="rt-ctx-actions">
+    <button type="button" className="rt-ctx-action" aria-label="Comment or ask" onClick={onComment}>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" /></svg>
+    </button>
+  </span>
+</li>
+```
+
+Svelte:
+
+```svelte
+<li class="rt-ctx">
+  <span>{item.title}</span>
+  <span class="rt-ctx-actions">
+    <button type="button" class="rt-ctx-action" aria-label="Comment or ask" onclick={onComment}>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" /></svg>
+    </button>
+  </span>
+</li>
+```
+
+Not for a page's one primary action, which stays a visible, labelled button. A destructive action
+still goes through its confirmation, and a hidden icon is never the only way to do something on
+touch.
 
 ## Pulling from Claude Design
 

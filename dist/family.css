@@ -1,4 +1,4 @@
-/* @lawfare/ragtime-design v0.2.1 · generated from tokens/family.json · do not edit */
+/* @lawfare/ragtime-design v0.3.0 · generated from tokens/family.json · do not edit */
 /*
  * RAGtime family tokens. Generated from tokens/family.json in Lawfare-Media/ragtime-design.
  * Do not edit: change the source, run `task build`, re-vendor.
@@ -50,6 +50,8 @@
   --rt-target: 32px; /* Icon target, desktop. */
   --rt-target-phone: 44px; /* Icon target below the phone breakpoint. */
   --rt-icon-stroke: 1.5;
+  --rt-motion-reveal: 120ms; /* Fade-in of contextual actions on hover or focus. None under prefers-reduced-motion. */
+  --rt-opacity-rest: 0.6; /* Contextual actions at rest where there is no hover (touch): shown, but quieter than content. */
 }
 
 :root[data-scheme="dark"],

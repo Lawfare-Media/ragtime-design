@@ -3,6 +3,28 @@
 Newest first. A decision made in a Claude Design chat or a meeting is recorded here, because those
 are not kept.
 
+## 2026-12-14 — contextual actions (decided by Thomas), v0.3.0
+
+Thomas, the same day: *communicate that things have contextual actions, without being verbose on
+the page.* Even a "comment or ask" link can be an icon that shows only on hover. This is a family
+rule, written here and in each product.
+
+- **A per-row or per-card secondary action is an icon-only button.** It stays hidden until its row
+  or card is hovered or holds keyboard focus (`:hover`, `:focus-within`), and fades in over
+  `--rt-motion-reveal` (120ms). Under `prefers-reduced-motion` it appears with no fade.
+- **The row says it is actionable.** On hover or focus its surface moves to `--rt-sunk` and any
+  border to `--rt-ink-faint`.
+- **Touch shows them always.** Where there is no hover (`@media (hover: none)`), the icons show at
+  rest at `--rt-opacity-rest` (0.6).
+- **The words are kept, not shown.** Each icon has an accessible name (`aria-label`) and a tooltip
+  with the same full words, and a visible focus ring.
+- **Not for:** a page's one primary action, which stays a visible, labelled button. A destructive
+  action still goes through its confirmation. A hidden icon is never the only way to do something
+  on touch.
+- **Shipped as** `family-actions.css`, a class contract (`.rt-ctx`, `.rt-ctx-actions`,
+  `.rt-ctx-action`) built from the family tokens. Two tokens are new: `--rt-motion-reveal` and
+  `--rt-opacity-rest`. The card is `design/cards/contextual-actions.html`.
+
 ## 2026-10-15 — round 2: synced to the Recordbench cuts (decision #250)
 
 Recordbench cut its front-page variants and the Press's single field (Recordbench decision #250,
