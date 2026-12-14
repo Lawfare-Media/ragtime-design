@@ -34,11 +34,11 @@ The package is installed straight from this public repo, pinned to a release tag
 registry and no token.
 
 ```sh
-npm install github:Lawfare-Media/ragtime-design#v0.1.0     # or: pnpm add …
+npm install github:Lawfare-Media/ragtime-design#v0.6.0     # or: pnpm add …
 ```
 
 The dependency appears in package.json as
-`"@lawfare/ragtime-design": "github:Lawfare-Media/ragtime-design#v0.1.0"`, and the lockfile pins
+`"@lawfare/ragtime-design": "github:Lawfare-Media/ragtime-design#v0.6.0"`, and the lockfile pins
 the exact commit.
 
 - **Plain CSS** (Recordbench, the Ledger, Investigations): `@import '@lawfare/ragtime-design/family.css';`.
