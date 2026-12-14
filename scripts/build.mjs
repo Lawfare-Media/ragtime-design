@@ -38,6 +38,8 @@ function css() {
     ...rows(src.space, 'space-'),
     ...rows(src.radius, 'radius-'),
     ...rows(src.chrome, ''),
+    ...rows(src.motion, 'motion-'),
+    ...rows(src.opacity, 'opacity-'),
   ];
   const dark = rows(src.color.dark, '');
   const bps = Object.entries(src.breakpoint)
@@ -111,6 +113,138 @@ function fonts() {
   ].join('\n');
 }
 
+// Contextual actions (ruled 2026-12-14): a row's or card's secondary actions are icon-only
+// buttons, hidden until the row is hovered or holds focus. Built from family.css's properties
+// only, so it needs family.css loaded first. Every token it reads must exist in the source.
+function actions() {
+  const v = (name) => {
+    const [group, key] = { 'motion-reveal': ['motion', 'reveal'], 'opacity-rest': ['opacity', 'rest'],
+      'sunk': ['color', 'sunk'], 'ink-faint': ['color', 'ink-faint'], 'ink-soft': ['color', 'ink-soft'],
+      'accent': ['color', 'accent'], 'accent-soft': ['color', 'accent-soft'], 'ink': ['color', 'ink'],
+      'paper': ['color', 'paper'], 'target': ['chrome', 'target'], 'target-phone': ['chrome', 'target-phone'],
+      'icon-stroke': ['chrome', 'icon-stroke'], 'space-1': ['space', '1'], 'radius-default': ['radius', 'default'],
+      'font-ui': ['font', 'ui'], 'text-xs': ['text', 'xs'] }[name] ?? [];
+    const node = group === 'color' ? src.color.light[key] : src[group]?.[key];
+    if (!node) throw new Error(`family-actions.css reads --rt-${name}, which tokens/family.json does not define`);
+    return `var(${P}${name})`;
+  };
+  return `/*
+ * Contextual actions. Import after family.css.
+ *
+ * A row's or card's secondary actions are icon-only buttons, shown when the row is hovered or
+ * holds keyboard focus. Where there is no hover (touch), they show always, at reduced emphasis.
+ * Each button carries its full words in aria-label; the tooltip draws from the same attribute.
+ *
+ *   .rt-ctx          the row or card that has actions
+ *   .rt-ctx-actions  the group of buttons inside it
+ *   .rt-ctx-action   one icon-only <button aria-label="Full words"><svg …/></button>
+ *
+ * Not for a page's one primary action (keep it a visible, labelled button), and never the only
+ * way to do something on touch. A destructive action still goes through its confirmation.
+ */
+
+.rt-ctx {
+  transition: background-color ${v('motion-reveal')} ease, border-color ${v('motion-reveal')} ease;
+}
+.rt-ctx:focus-within {
+  background-color: ${v('sunk')};
+}
+@media (hover: hover) {
+  .rt-ctx:hover {
+    background-color: ${v('sunk')};
+    border-color: ${v('ink-faint')};
+  }
+}
+
+.rt-ctx-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: ${v('space-1')};
+  opacity: 0;
+  transition: opacity ${v('motion-reveal')} ease;
+}
+.rt-ctx:hover .rt-ctx-actions,
+.rt-ctx:focus-within .rt-ctx-actions {
+  opacity: 1;
+}
+@media (hover: none) {
+  .rt-ctx-actions {
+    opacity: ${v('opacity-rest')};
+  }
+}
+
+.rt-ctx-action {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  inline-size: ${v('target')};
+  block-size: ${v('target')};
+  padding: 0;
+  border: 0;
+  border-radius: ${v('radius-default')};
+  background: transparent;
+  color: ${v('ink-soft')};
+  font: inherit;
+  cursor: pointer;
+}
+.rt-ctx-action svg {
+  inline-size: 1rem;
+  block-size: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: ${v('icon-stroke')};
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.rt-ctx-action:hover {
+  color: ${v('accent')};
+  background: ${v('accent-soft')};
+}
+.rt-ctx-action:focus-visible {
+  outline: 2px solid ${v('accent')};
+  outline-offset: 2px;
+}
+
+/* The tooltip: the button's aria-label, above it, on hover or keyboard focus. */
+.rt-ctx-action[aria-label]::after {
+  content: attr(aria-label);
+  position: absolute;
+  inset-block-end: calc(100% + ${v('space-1')});
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  padding: 2px 6px;
+  border-radius: ${v('radius-default')};
+  background: ${v('ink')};
+  color: ${v('paper')};
+  font: 500 ${v('text-xs')}/1.4 ${v('font-ui')};
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity ${v('motion-reveal')} ease;
+  z-index: 1;
+}
+.rt-ctx-action[aria-label]:hover::after,
+.rt-ctx-action[aria-label]:focus-visible::after {
+  opacity: 1;
+}
+
+@media (max-width: 40rem) {
+  .rt-ctx-action {
+    inline-size: ${v('target-phone')};
+    block-size: ${v('target-phone')};
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rt-ctx,
+  .rt-ctx-actions,
+  .rt-ctx-action[aria-label]::after {
+    transition: none;
+  }
+}
+`;
+}
+
 mkdirSync(join(out, 'fonts'), { recursive: true });
 copyFileSync(join(root, 'fonts/inter/InterVariable.woff2'), join(out, 'fonts/InterVariable.woff2'));
 copyFileSync(join(root, 'fonts/inter/InterVariable-Italic.woff2'), join(out, 'fonts/InterVariable-Italic.woff2'));
@@ -120,6 +254,7 @@ const files = {
   'family-fonts.css': `/*${header('')} */\n${fonts()}`,
   'family.css': `/*${header('')} */\n${css()}`,
   'family.tailwind.css': `/*${header('')} */\n${tailwind()}`,
+  'family-actions.css': `/*${header('')} */\n${actions()}`,
   'family.json': JSON.stringify(src, null, 2) + '\n',
 };
 

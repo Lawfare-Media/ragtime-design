@@ -1,0 +1,115 @@
+/* @lawfare/ragtime-design v0.3.0 · generated from tokens/family.json · do not edit */
+/*
+ * Contextual actions. Import after family.css.
+ *
+ * A row's or card's secondary actions are icon-only buttons, shown when the row is hovered or
+ * holds keyboard focus. Where there is no hover (touch), they show always, at reduced emphasis.
+ * Each button carries its full words in aria-label; the tooltip draws from the same attribute.
+ *
+ *   .rt-ctx          the row or card that has actions
+ *   .rt-ctx-actions  the group of buttons inside it
+ *   .rt-ctx-action   one icon-only <button aria-label="Full words"><svg …/></button>
+ *
+ * Not for a page's one primary action (keep it a visible, labelled button), and never the only
+ * way to do something on touch. A destructive action still goes through its confirmation.
+ */
+
+.rt-ctx {
+  transition: background-color var(--rt-motion-reveal) ease, border-color var(--rt-motion-reveal) ease;
+}
+.rt-ctx:focus-within {
+  background-color: var(--rt-sunk);
+}
+@media (hover: hover) {
+  .rt-ctx:hover {
+    background-color: var(--rt-sunk);
+    border-color: var(--rt-ink-faint);
+  }
+}
+
+.rt-ctx-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--rt-space-1);
+  opacity: 0;
+  transition: opacity var(--rt-motion-reveal) ease;
+}
+.rt-ctx:hover .rt-ctx-actions,
+.rt-ctx:focus-within .rt-ctx-actions {
+  opacity: 1;
+}
+@media (hover: none) {
+  .rt-ctx-actions {
+    opacity: var(--rt-opacity-rest);
+  }
+}
+
+.rt-ctx-action {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  inline-size: var(--rt-target);
+  block-size: var(--rt-target);
+  padding: 0;
+  border: 0;
+  border-radius: var(--rt-radius-default);
+  background: transparent;
+  color: var(--rt-ink-soft);
+  font: inherit;
+  cursor: pointer;
+}
+.rt-ctx-action svg {
+  inline-size: 1rem;
+  block-size: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--rt-icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.rt-ctx-action:hover {
+  color: var(--rt-accent);
+  background: var(--rt-accent-soft);
+}
+.rt-ctx-action:focus-visible {
+  outline: 2px solid var(--rt-accent);
+  outline-offset: 2px;
+}
+
+/* The tooltip: the button's aria-label, above it, on hover or keyboard focus. */
+.rt-ctx-action[aria-label]::after {
+  content: attr(aria-label);
+  position: absolute;
+  inset-block-end: calc(100% + var(--rt-space-1));
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  padding: 2px 6px;
+  border-radius: var(--rt-radius-default);
+  background: var(--rt-ink);
+  color: var(--rt-paper);
+  font: 500 var(--rt-text-xs)/1.4 var(--rt-font-ui);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--rt-motion-reveal) ease;
+  z-index: 1;
+}
+.rt-ctx-action[aria-label]:hover::after,
+.rt-ctx-action[aria-label]:focus-visible::after {
+  opacity: 1;
+}
+
+@media (max-width: 40rem) {
+  .rt-ctx-action {
+    inline-size: var(--rt-target-phone);
+    block-size: var(--rt-target-phone);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rt-ctx,
+  .rt-ctx-actions,
+  .rt-ctx-action[aria-label]::after {
+    transition: none;
+  }
+}

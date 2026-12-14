@@ -1,6 +1,6 @@
 {
   "name": "@lawfare/ragtime-design",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Design tokens for the RAGtime family: RAGtime, The Ledger, Recordbench and the investigations.",
   "license": "UNLICENSED",
   "repository": "github:Lawfare-Media/ragtime-design",
@@ -11,6 +11,7 @@
     "./family.css": "./dist/family.css",
     "./family.tailwind.css": "./dist/family.tailwind.css",
     "./family-fonts.css": "./dist/family-fonts.css",
+    "./family-actions.css": "./dist/family-actions.css",
     "./family.json": "./dist/family.json",
     "./fonts/*": "./dist/fonts/*",
     "./package.json": "./package.json"
